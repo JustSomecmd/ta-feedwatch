@@ -1,5 +1,7 @@
 # ta-feedwatch
 
+> **Moved:** ta-feedwatch is now the feed reader of [media-coordinator](https://github.com/JustSomecmd/media-coordinator) (`ROLE=feeds`), from 0.5.0 on. This repo stays at 0.4.0. The coordinator takes over this version's data folder as it is.
+
 Queues new YouTube uploads in [TubeArchivist](https://github.com/tubearchivist/tubearchivist) within minutes, instead of waiting for TubeArchivist's scheduled subscription scan.
 
 It reads the channels you're subscribed to in TubeArchivist, checks each channel's YouTube feed every few minutes, and hands every new upload to TubeArchivist's download queue with autostart. Nothing has to be reachable from the internet: the watcher only makes outgoing requests, to YouTube and to TubeArchivist. A small web app shows what it found and what happened to each video.
